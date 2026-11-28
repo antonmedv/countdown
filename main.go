@@ -123,6 +123,7 @@ loop:
 			}
 
 			if ev.Type == termbox.EventResize {
+				termbox.Sync();
 				w, h = termbox.Size()
 				draw(durationToDraw(timeLeft, totalDuration, countUp), w, h, title)
 
